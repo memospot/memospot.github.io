@@ -17,7 +17,7 @@
     "enabled": true,
     "rules": {
       // https://biomejs.dev/linter/rules/
-      "recommended": true,
+      "preset": "recommended",
       "correctness": {
         "noUndeclaredVariables": "error",
         "noUnusedImports": { "level": "error", "fix": "safe" },
