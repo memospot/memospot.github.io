@@ -272,7 +272,7 @@ rustup component add clippy rust-analyzer
         cargo-cache@0.8.3 \
         cargo-edit@0.13.8 \
         cargo-xwin@0.20.2 \
-        dprint@0.50.2 \
+        dprint@0.66.1 \
         just@1.45.0 \
         tauri-cli@2.9.5 \
         -y
@@ -287,7 +287,7 @@ rustup component add clippy rust-analyzer
         --targets=$(& rustc -vV | Select-String -Pattern "^host:" | ForEach-Object {$_.Line.Split(':')[1].Trim()}) `
         cargo-cache@0.8.3 `
         cargo-edit@0.13.8 `
-        dprint@0.50.2 `
+        dprint@0.66.1 `
         just@1.45.0 `
         tauri-cli@2.9.5 `
         -y

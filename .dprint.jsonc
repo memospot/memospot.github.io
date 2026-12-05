@@ -15,17 +15,17 @@
     // DO NOT USE PRETTIER WASM. It bypasses the include rules and will mess things up.
     //
     // https://github.com/dprint/dprint-plugin-exec/releases
-    "https://plugins.dprint.dev/exec-0.7.3.json@a7898d5f1897e77bff474cec3d948c3ec3a7f455e32de2cc60c8adb9a5dd24aa",
+    "npm:@dprint/exec@0.9.0/plugin.json@d4f708dc00798b51013ca4e7c26a86656bfb31e7255cdcde28a487f86813e34d",
     // https://github.com/dprint/dprint-plugin-biome/releases
-    "https://plugins.dprint.dev/biome-0.13.11.wasm@56572361caf601d298f5a05f601672ee6b181ce352404015a6d0142208db9469",
+    "npm:@dprint/biome@0.15.10@9ee4a91b6a643c99a61d09df76d3b50c088ff18893d1175d2cf80342e79bc4b9",
     // https://github.com/g-plane/malva/releases
-    "https://plugins.dprint.dev/g-plane/malva-v0.16.0.wasm@1c1b31f972ef5aae052f97b6723aaf962e0175c5bbe4ba877e092512af354113",
+    "npm:dprint-plugin-malva@0.16.1@fec6fc1cd5f3f26141fa81670a7f5fa1448c68e372fd1b48890fe3087e75f63d",
     // https://github.com/dprint/dprint-plugin-markdown/releases
-    "https://plugins.dprint.dev/markdown-0.24.0.wasm@cf7e65674b7eb5d91f85152ae9020dc8b3e73bd7944efcbfb05df71081217764",
+    "npm:@dprint/markdown@0.30.1@9c25dc755ff5e8db13bf5fb82fc28c6231ef5ab33d3ea0c401c289a5274a279a",
     // https://github.com/g-plane/markup_fmt/releases
-    "https://plugins.dprint.dev/g-plane/markup_fmt-v0.27.3.wasm@07cebe7cebf3660d15a92ad94888f2b04903ee0c1aabbb6a5b8a018720d04568",
+    "npm:dprint-plugin-markup@0.28.0@e011a6bdf3e84ca8870748478499f971d819022f62b48c6806aecdb3434a796c",
     // https://github.com/g-plane/pretty_yaml/releases
-    "https://plugins.dprint.dev/g-plane/pretty_yaml-v0.6.0.wasm@40a2fdda7040317eb1b23520f3a00769a5571eedb049c4ca9175c1b9eeba01ae"
+    "npm:dprint-plugin-yaml@0.6.0@aee3873f443c9f749521ea171cd38ed381491123aa4530684dd0d6e3deb6727b"
   ],
   "exec": {
     "commands": [
